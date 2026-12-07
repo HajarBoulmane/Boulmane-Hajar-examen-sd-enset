@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b6bdef5e-ed7f-409d-b7a0-6ad5544a6f6e" name="Changes" comment="Added chat bot service qith editing configurations for transfer and beneficiary services">
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/net/hajar/beneficiaryservice/query/tools/BeneficiaryMcpTools.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/beneficiary-service/src/main/java/net/hajar/beneficiaryservice/query/tools/McpConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chat-bot-service/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chat-bot-service/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chat-bot-service/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chat-bot-service/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chat-bot-service/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chat-bot-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chat-bot-service/src/main/java/net/hajar/chatbotservice/ChatBotServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chat-bot-service/src/main/java/net/hajar/chatbotservice/config/ChatConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chat-bot-service/src/main/java/net/hajar/chatbotservice/web/ChatController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chat-bot-service/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chat-bot-service/src/test/java/net/hajar/chatbotservice/ChatBotServiceApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/net/hajar/transferservice/query/tools/McpConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/transfer-service/src/main/java/net/hajar/transferservice/query/tools/TransferMcpTools.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Docker Compose" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;HajarBoulmane&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/HajarBoulmane/Boulmane-Hajar-examen-sd-enset.git&quot;,
+    &quot;accountId&quot;: &quot;74759988-605b-4b51-addd-f48a2b73c52d&quot;
+  }
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0062042225329944" />
+      <entry key="MS500" value="1.668052801111151" />
+      <entry key="S2" value="4.036720389181799" />
+      <entry key="S5" value="7.563570099034423" />
+      <entry key="S10" value="11.156775982384644" />
+      <entry key="S30" value="18.139477676424256" />
+      <entry key="S60" value="24.214743705202892" />
+      <entry key="M2" value="29.896885095038787" />
+      <entry key="M5" value="36.665002003857204" />
+      <entry key="M10" value="49.035500190219935" />
+      <entry key="M15" value="61.96907671040877" />
+      <entry key="M30" value="88.82366380272519" />
+      <entry key="H1" value="112.24728026925786" />
+      <entry key="H2" value="127.89948046914786" />
+      <entry key="H4" value="136.97264411833143" />
+      <entry key="D1" value="145.25818785956207" />
+      <entry key="W1" value="146.74938165675226" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.899183267257262" />
+      <entry key="MS500" value="1.4106114223168027" />
+      <entry key="S2" value="3.727672132346777" />
+      <entry key="S5" value="7.373039068639276" />
+      <entry key="S10" value="11.042943276706357" />
+      <entry key="S30" value="18.090746695215245" />
+      <entry key="S60" value="24.18397946468189" />
+      <entry key="M2" value="29.87809685660443" />
+      <entry key="M5" value="36.65609072168111" />
+      <entry key="M10" value="49.030343137856946" />
+      <entry key="M15" value="61.965202386233166" />
+      <entry key="M30" value="88.82127594418823" />
+      <entry key="H1" value="112.24588803153554" />
+      <entry key="H2" value="127.8987176346092" />
+      <entry key="H4" value="136.97224329004757" />
+      <entry key="D1" value="145.25811809325597" />
+      <entry key="W1" value="146.74937161389212" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3N8gUWcbJXbTLvvpOat90GApu3l" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.BeneficiaryServiceApplication.executor": "Run",
+    "Spring Boot.ChatBotServiceApplication.executor": "Run",
+    "Spring Boot.TransferServiceApplication.executor": "Run",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/hajar/Documents/Arch_Microservices/Boulmane-Hajar-examen-sd-enset",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/home/hajar/Documents/Arch_Microservices/Boulmane-Hajar-examen-sd-enset/src/main/java/net/hajar/Main.java"
+  }
+}]]></component>
+  <component name="RunManager" selected="Spring Boot.ChatBotServiceApplication">
+    <configuration name="BeneficiaryServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="beneficiary-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="net.hajar.beneficiaryservice.BeneficiaryServiceApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="net.hajar.beneficiaryservice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ChatBotServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="chat-bot-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="net.hajar.chatbotservice.ChatBotServiceApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="net.hajar.chatbotservice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TransferServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="transfer-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="net.hajar.transferservice.TransferServiceApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="net.hajar.transferservice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.ChatBotServiceApplication" />
+        <item itemvalue="Spring Boot.TransferServiceApplication" />
+        <item itemvalue="Spring Boot.BeneficiaryServiceApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b6bdef5e-ed7f-409d-b7a0-6ad5544a6f6e" name="Changes" comment="" />
+      <created>1796634127640</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796634127640</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Set up project and module beneficiary-service qith command and query pattern" />
+    <MESSAGE value="Fixed query and command structure" />
+    <MESSAGE value="Edit Transfer service logic command and query" />
+    <option name="LAST_COMMIT_MESSAGE" value="Edit Transfer service logic command and query" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/net/hajar/Main.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
