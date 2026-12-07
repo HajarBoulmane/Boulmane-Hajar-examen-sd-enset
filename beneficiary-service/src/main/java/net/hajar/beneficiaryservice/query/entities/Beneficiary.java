@@ -5,7 +5,7 @@ import jakarta.persistence.EnumType;
 import jakarta.persistence.Enumerated;
 import jakarta.persistence.Id;
 import lombok.*;
-import net.hajar.beneficiaryservice.commonapi.enums.PersonType;
+import net.hajar.beneficiaryservice.enums.PersonType;
 
 @Entity
 @Getter

@@ -2,7 +2,7 @@ package net.hajar.beneficiaryservice.query.handlers;
 
 import lombok.AllArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import net.hajar.beneficiaryservice.commonapi.events.BeneficiaryCreatedEvent;
+import net.hajar.beneficiaryservice.events.BeneficiaryCreatedEvent;
 import net.hajar.beneficiaryservice.query.entities.Beneficiary;
 import net.hajar.beneficiaryservice.query.repository.BeneficiaryRepository;
 import org.axonframework.eventhandling.EventHandler;

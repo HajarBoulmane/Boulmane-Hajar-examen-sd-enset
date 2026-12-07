@@ -1,4 +1,4 @@
-package net.hajar.beneficiaryservice.commonapi.queries;
+package net.hajar.beneficiaryservice.query.queries;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 

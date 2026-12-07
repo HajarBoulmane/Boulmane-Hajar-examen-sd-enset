@@ -1,14 +1,15 @@
-package net.hajar.beneficiaryservice.commonapi.dtos;
+package net.hajar.beneficiaryservice.events;
 
 import lombok.AllArgsConstructor;
-import lombok.Data;
+import lombok.Getter;
 import lombok.NoArgsConstructor;
-import net.hajar.beneficiaryservice.commonapi.enums.PersonType;
+import net.hajar.beneficiaryservice.enums.PersonType;
 
-@Data
+@Getter
 @NoArgsConstructor
 @AllArgsConstructor
-public class CreateBeneficiaryRequestDTO {
+public class BeneficiaryCreatedEvent {
+    private String id;
     private String name;
     private String firstName;
     private String rib;

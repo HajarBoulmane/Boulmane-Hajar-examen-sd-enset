@@ -1,4 +1,4 @@
-package net.hajar.beneficiaryservice.commonapi.queries;
+package net.hajar.beneficiaryservice.query.queries;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

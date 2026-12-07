@@ -1,9 +1,9 @@
 package net.hajar.beneficiaryservice.command.aggregates;
 
 import lombok.extern.slf4j.Slf4j;
-import net.hajar.beneficiaryservice.commonapi.commands.CreateBeneficiaryCommand;
-import net.hajar.beneficiaryservice.commonapi.enums.PersonType;
-import net.hajar.beneficiaryservice.commonapi.events.BeneficiaryCreatedEvent;
+import net.hajar.beneficiaryservice.command.commands.CreateBeneficiaryCommand;
+import net.hajar.beneficiaryservice.enums.PersonType;
+import net.hajar.beneficiaryservice.events.BeneficiaryCreatedEvent;
 import org.axonframework.commandhandling.CommandHandler;
 import org.axonframework.eventsourcing.EventSourcingHandler;
 import org.axonframework.modelling.command.AggregateIdentifier;

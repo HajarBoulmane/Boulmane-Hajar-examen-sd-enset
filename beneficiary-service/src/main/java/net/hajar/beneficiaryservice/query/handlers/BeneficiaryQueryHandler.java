@@ -1,8 +1,8 @@
 package net.hajar.beneficiaryservice.query.handlers;
 
 import lombok.AllArgsConstructor;
-import net.hajar.beneficiaryservice.commonapi.queries.GetAllBeneficiariesQuery;
-import net.hajar.beneficiaryservice.commonapi.queries.GetBeneficiaryByIdQuery;
+import net.hajar.beneficiaryservice.query.queries.GetAllBeneficiariesQuery;
+import net.hajar.beneficiaryservice.query.queries.GetBeneficiaryByIdQuery;
 import net.hajar.beneficiaryservice.query.entities.Beneficiary;
 import net.hajar.beneficiaryservice.query.repository.BeneficiaryRepository;
 import org.axonframework.queryhandling.QueryHandler;

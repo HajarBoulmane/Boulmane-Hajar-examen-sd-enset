@@ -1,8 +1,8 @@
 package net.hajar.beneficiaryservice.command.controllers;
 
 import lombok.AllArgsConstructor;
-import net.hajar.beneficiaryservice.commonapi.commands.CreateBeneficiaryCommand;
-import net.hajar.beneficiaryservice.commonapi.dtos.CreateBeneficiaryRequestDTO;
+import net.hajar.beneficiaryservice.command.commands.CreateBeneficiaryCommand;
+import net.hajar.beneficiaryservice.command.dtos.CreateBeneficiaryRequestDTO;
 import org.axonframework.commandhandling.gateway.CommandGateway;
 import org.axonframework.eventsourcing.eventstore.EventStore;
 import org.springframework.http.HttpStatus;
