@@ -4,45 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b6bdef5e-ed7f-409d-b7a0-6ad5544a6f6e" name="Changes" comment="Fixed data problems with datainitializer and modified mcptool">
-      <change afterPath="$PROJECT_DIR$/config-service/.gitattributes" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config-service/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config-service/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config-service/mvnw" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config-service/mvnw.cmd" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config-service/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config-service/src/main/java/net/hajar/configservice/ConfigServiceApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config-service/src/main/resources/application.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config-service/src/test/java/net/hajar/configservice/ConfigServiceApplicationTests.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/discovery-service/.gitattributes" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/discovery-service/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/discovery-service/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/discovery-service/mvnw" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/discovery-service/mvnw.cmd" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/discovery-service/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/discovery-service/src/main/java/net/hajar/discoveryservice/DiscoveryServiceApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/discovery-service/src/main/resources/application.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/discovery-service/src/test/java/net/hajar/discoveryservice/DiscoveryServiceApplicationTests.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gateway-service/.gitattributes" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gateway-service/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gateway-service/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gateway-service/mvnw" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gateway-service/mvnw.cmd" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gateway-service/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gateway-service/src/main/java/net/hajar/gatewayservice/GatewayServiceApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gateway-service/src/main/resources/application.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gateway-service/src/test/java/net/hajar/gatewayservice/GatewayServiceApplicationTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+    <list default="true" id="b6bdef5e-ed7f-409d-b7a0-6ad5544a6f6e" name="Changes" comment="Added global configuration of transfer,beneficiary and chatbot services">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/beneficiary-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/beneficiary-service/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/beneficiary-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/beneficiary-service/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat-bot-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/chat-bot-service/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat-bot-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/chat-bot-service/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/transfer-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/transfer-service/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/transfer-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/transfer-service/src/main/resources/application.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -58,7 +21,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/config-repo-exam" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -81,61 +44,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0535970774137446" />
-      <entry key="MS500" value="2.606998471727212" />
-      <entry key="S2" value="7.278529658317408" />
-      <entry key="S5" value="12.442367363203738" />
-      <entry key="S10" value="16.609657978350093" />
-      <entry key="S30" value="22.614429898295846" />
-      <entry key="S60" value="25.33623528715026" />
-      <entry key="M2" value="27.53682497686827" />
-      <entry key="M5" value="32.740463463447895" />
-      <entry key="M10" value="41.54821244587281" />
-      <entry key="M15" value="51.2498236465029" />
-      <entry key="M30" value="80.8480067084154" />
-      <entry key="H1" value="120.4337174314266" />
-      <entry key="H2" value="155.0884616153802" />
-      <entry key="H4" value="178.392297411872" />
-      <entry key="D1" value="201.81193170023403" />
-      <entry key="W1" value="206.2478047457218" />
+      <entry key="MS100" value="1.0018898825394875" />
+      <entry key="MS500" value="1.6417087834187232" />
+      <entry key="S2" value="4.22481219844391" />
+      <entry key="S5" value="7.834727955620927" />
+      <entry key="S10" value="10.679314922620929" />
+      <entry key="S30" value="18.252271952221857" />
+      <entry key="S60" value="27.446199639330853" />
+      <entry key="M2" value="42.149395502546014" />
+      <entry key="M5" value="68.24018790317957" />
+      <entry key="M10" value="89.86683380243488" />
+      <entry key="M15" value="104.70684282564669" />
+      <entry key="M30" value="140.03252984533157" />
+      <entry key="H1" value="184.39788129599174" />
+      <entry key="H2" value="223.4717215486416" />
+      <entry key="H4" value="250.04255095638803" />
+      <entry key="D1" value="276.9958000663273" />
+      <entry key="W1" value="282.128739850979" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS500" value="1.3890422073335018E-110" />
+      <entry key="S2" value="3.4330399760120155E-28" />
+      <entry key="S5" value="1.0334073455831758E-11" />
+      <entry key="S10" value="3.214665372294876E-6" />
+      <entry key="S30" value="0.01475860323120691" />
+      <entry key="S60" value="0.12148499179407687" />
+      <entry key="M2" value="0.3485469721487719" />
+      <entry key="M5" value="0.6560010367472028" />
+      <entry key="M10" value="0.8099389092685961" />
+      <entry key="M15" value="0.8688967548901712" />
+      <entry key="M30" value="0.9321463162455624" />
+      <entry key="H1" value="0.9654772479170913" />
+      <entry key="H2" value="0.982587017987258" />
+      <entry key="H4" value="0.9912552738761373" />
+      <entry key="D1" value="0.9985372066571166" />
+      <entry key="W1" value="0.9997908983977095" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9816121010943878" />
-      <entry key="MS500" value="2.558573517788396" />
-      <entry key="S2" value="7.207753380862894" />
-      <entry key="S5" value="12.27652859692383" />
-      <entry key="S10" value="16.424623770229655" />
-      <entry key="S30" value="22.49399166416156" />
-      <entry key="S60" value="25.262791024073355" />
-      <entry key="M2" value="27.4958566086696" />
-      <entry key="M5" value="32.72190960735995" />
-      <entry key="M10" value="41.5374668336213" />
-      <entry key="M15" value="51.24179469808734" />
-      <entry key="M30" value="80.84299257964433" />
-      <entry key="H1" value="120.43066510665865" />
-      <entry key="H2" value="155.08671835681835" />
-      <entry key="H4" value="178.39135589158204" />
-      <entry key="D1" value="201.81176336474155" />
-      <entry key="W1" value="206.24778039277612" />
+      <entry key="MS100" value="0.012225735562739162" />
+      <entry key="MS500" value="1.0129270130342232" />
+      <entry key="S2" value="3.9873690565690705" />
+      <entry key="S5" value="7.722729083076032" />
+      <entry key="S10" value="10.616860741547413" />
+      <entry key="S30" value="18.236407069871504" />
+      <entry key="S60" value="27.544003570171714" />
+      <entry key="M2" value="42.47656023611943" />
+      <entry key="M5" value="68.87859668880925" />
+      <entry key="M10" value="90.6638973456415" />
+      <entry key="M15" value="105.56548464019191" />
+      <entry key="M30" value="140.95803275977684" />
+      <entry key="H1" value="185.35930894150113" />
+      <entry key="H2" value="224.45200423518102" />
+      <entry key="H4" value="251.03256491160127" />
+      <entry key="D1" value="277.9941158641063" />
+      <entry key="W1" value="283.12849873172513" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -215,9 +178,9 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Spring Boot.BeneficiaryServiceApplication" />
         <item itemvalue="Spring Boot.ChatBotServiceApplication" />
         <item itemvalue="Spring Boot.TransferServiceApplication" />
-        <item itemvalue="Spring Boot.BeneficiaryServiceApplication" />
       </list>
     </recent_temporary>
   </component>
@@ -247,7 +210,9 @@
     <MESSAGE value="Edit Transfer service logic command and query" />
     <MESSAGE value="Added chat bot service qith editing configurations for transfer and beneficiary services" />
     <MESSAGE value="Fixed data problems with datainitializer and modified mcptool" />
-    <option name="LAST_COMMIT_MESSAGE" value="Fixed data problems with datainitializer and modified mcptool" />
+    <MESSAGE value="Added gateway,discovery and config services with config directory as a separated repo" />
+    <MESSAGE value="Added global configuration of transfer,beneficiary and chatbot services" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added global configuration of transfer,beneficiary and chatbot services" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
