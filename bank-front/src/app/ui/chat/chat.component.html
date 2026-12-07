@@ -1,0 +1,16 @@
+<div class="card">
+  <div class="card-header"><i class="bi bi-robot"></i> Assistant bancaire</div>
+  <div class="card-body" style="min-height: 300px">
+    <div *ngFor="let m of messages" class="mb-2" [class.text-end]="m.from === 'user'">
+      <span class="badge p-2 text-wrap" [class.text-bg-primary]="m.from === 'user'" [class.text-bg-secondary]="m.from === 'bot'"
+            style="max-width: 80%; text-align: left">{{ m.text }}</span>
+    </div>
+    <div *ngIf="loading" class="text-muted">L'assistant réfléchit...</div>
+  </div>
+  <div class="card-footer">
+    <form (ngSubmit)="send()" class="input-group">
+      <input class="form-control" placeholder="Posez votre question..." name="question" [(ngModel)]="question">
+      <button class="btn btn-primary" type="submit"><i class="bi bi-send"></i></button>
+    </form>
+  </div>
+</div>

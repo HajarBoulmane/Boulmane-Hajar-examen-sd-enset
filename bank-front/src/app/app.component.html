@@ -1,0 +1,11 @@
+<nav class="navbar navbar-expand navbar-dark bg-dark px-3">
+  <a class="navbar-brand" routerLink="/"><i class="bi bi-bank"></i> Banque POC</a>
+  <ul class="navbar-nav">
+    <li class="nav-item"><a class="nav-link" routerLink="/beneficiaries" routerLinkActive="active"><i class="bi bi-people"></i> Bénéficiaires</a></li>
+    <li class="nav-item"><a class="nav-link" routerLink="/transfers" routerLinkActive="active"><i class="bi bi-arrow-left-right"></i> Virements</a></li>
+    <li class="nav-item"><a class="nav-link" routerLink="/chat" routerLinkActive="active"><i class="bi bi-chat-dots"></i> Assistant</a></li>
+  </ul>
+</nav>
+<div class="container mt-4">
+  <router-outlet></router-outlet>
+</div>

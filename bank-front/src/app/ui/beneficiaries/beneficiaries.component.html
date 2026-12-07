@@ -1,0 +1,28 @@
+<div class="card mb-4">
+  <div class="card-header">Nouveau bénéficiaire</div>
+  <div class="card-body">
+    <form (ngSubmit)="save()" class="row g-2">
+      <div class="col-md-3"><input class="form-control" placeholder="Nom" name="name" [(ngModel)]="form.name"></div>
+      <div class="col-md-3"><input class="form-control" placeholder="Prénom" name="firstName" [(ngModel)]="form.firstName"></div>
+      <div class="col-md-3"><input class="form-control" placeholder="RIB (24 chiffres)" name="rib" [(ngModel)]="form.rib"></div>
+      <div class="col-md-2">
+        <select class="form-select" name="personType" [(ngModel)]="form.personType">
+          <option value="PHYSICAL">Physique</option>
+          <option value="MORAL">Morale</option>
+        </select>
+      </div>
+      <div class="col-md-1"><button class="btn btn-primary w-100" type="submit"><i class="bi bi-plus-lg"></i></button></div>
+    </form>
+    <div *ngIf="message" class="alert alert-success mt-3 mb-0">{{ message }}</div>
+    <div *ngIf="error" class="alert alert-danger mt-3 mb-0">{{ error }}</div>
+  </div>
+</div>
+
+<table class="table table-striped">
+  <thead><tr><th>ID</th><th>Nom</th><th>Prénom</th><th>RIB</th><th>Type</th></tr></thead>
+  <tbody>
+    <tr *ngFor="let b of beneficiaries">
+      <td>{{ b.id }}</td><td>{{ b.name }}</td><td>{{ b.firstName }}</td><td>{{ b.rib }}</td><td>{{ b.personType }}</td>
+    </tr>
+  </tbody>
+</table>

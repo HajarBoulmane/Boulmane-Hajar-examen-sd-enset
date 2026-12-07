@@ -5,7 +5,42 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b6bdef5e-ed7f-409d-b7a0-6ad5544a6f6e" name="Changes" comment="Added global configuration of transfer,beneficiary and chatbot services">
+      <change afterPath="$PROJECT_DIR$/bank-front/.editorconfig" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/angular.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/app/api.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/app/app-routing.module.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/app/app.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/app/app.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/app/app.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/app/app.module.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/app/ui/beneficiaries/beneficiaries.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/app/ui/beneficiaries/beneficiaries.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/app/ui/beneficiaries/beneficiaries.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/app/ui/chat/chat.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/app/ui/chat/chat.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/app/ui/chat/chat.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/app/ui/transfers/transfers.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/app/ui/transfers/transfers.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/app/ui/transfers/transfers.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/assets/.gitkeep" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/favicon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/main.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/src/styles.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/tsconfig.app.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bank-front/tsconfig.spec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/beneficiary-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/beneficiary-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/config-service/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gateway-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/gateway-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gateway-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/gateway-service/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/transfer-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/transfer-service/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,7 +56,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/config-repo-exam" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -44,61 +79,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0018898825394875" />
-      <entry key="MS500" value="1.6417087834187232" />
-      <entry key="S2" value="4.22481219844391" />
-      <entry key="S5" value="7.834727955620927" />
-      <entry key="S10" value="10.679314922620929" />
-      <entry key="S30" value="18.252271952221857" />
-      <entry key="S60" value="27.446199639330853" />
-      <entry key="M2" value="42.149395502546014" />
-      <entry key="M5" value="68.24018790317957" />
-      <entry key="M10" value="89.86683380243488" />
-      <entry key="M15" value="104.70684282564669" />
-      <entry key="M30" value="140.03252984533157" />
-      <entry key="H1" value="184.39788129599174" />
-      <entry key="H2" value="223.4717215486416" />
-      <entry key="H4" value="250.04255095638803" />
-      <entry key="D1" value="276.9958000663273" />
-      <entry key="W1" value="282.128739850979" />
+      <entry key="MS100" value="1.0026720023242766" />
+      <entry key="MS500" value="1.4141188869939383" />
+      <entry key="S2" value="2.9418916472727696" />
+      <entry key="S5" value="4.812377415390084" />
+      <entry key="S10" value="7.446609560864803" />
+      <entry key="S30" value="12.53846107252491" />
+      <entry key="S60" value="14.954255000032278" />
+      <entry key="M2" value="17.410596134535364" />
+      <entry key="M5" value="33.46160972162524" />
+      <entry key="M10" value="65.33453042916074" />
+      <entry key="M15" value="90.08128822584466" />
+      <entry key="M30" value="141.50575860104487" />
+      <entry key="H1" value="199.73705252015927" />
+      <entry key="H2" value="250.2201611363851" />
+      <entry key="H4" value="284.7529297227316" />
+      <entry key="D1" value="320.0834515263943" />
+      <entry key="W1" value="326.8501633394002" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.3890422073335018E-110" />
-      <entry key="S2" value="3.4330399760120155E-28" />
-      <entry key="S5" value="1.0334073455831758E-11" />
-      <entry key="S10" value="3.214665372294876E-6" />
-      <entry key="S30" value="0.01475860323120691" />
-      <entry key="S60" value="0.12148499179407687" />
-      <entry key="M2" value="0.3485469721487719" />
-      <entry key="M5" value="0.6560010367472028" />
-      <entry key="M10" value="0.8099389092685961" />
-      <entry key="M15" value="0.8688967548901712" />
-      <entry key="M30" value="0.9321463162455624" />
-      <entry key="H1" value="0.9654772479170913" />
-      <entry key="H2" value="0.982587017987258" />
-      <entry key="H4" value="0.9912552738761373" />
-      <entry key="D1" value="0.9985372066571166" />
-      <entry key="W1" value="0.9997908983977095" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="4.467383008107193E-147" />
+      <entry key="S5" value="2.8841727894456307E-59" />
+      <entry key="S10" value="5.370449505810139E-30" />
+      <entry key="S30" value="1.7512045590757962E-10" />
+      <entry key="S60" value="1.3233308577509246E-5" />
+      <entry key="M2" value="0.003637761478919311" />
+      <entry key="M5" value="0.10576298215117165" />
+      <entry key="M10" value="0.32521221095028374" />
+      <entry key="M15" value="0.47290934492188885" />
+      <entry key="M30" value="0.6876840443996709" />
+      <entry key="H1" value="0.8292671731110967" />
+      <entry key="H2" value="0.9106410780933928" />
+      <entry key="H4" value="0.9542751584807128" />
+      <entry key="D1" value="0.9922298080624119" />
+      <entry key="W1" value="0.9988862582179286" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.012225735562739162" />
-      <entry key="MS500" value="1.0129270130342232" />
-      <entry key="S2" value="3.9873690565690705" />
-      <entry key="S5" value="7.722729083076032" />
-      <entry key="S10" value="10.616860741547413" />
-      <entry key="S30" value="18.236407069871504" />
-      <entry key="S60" value="27.544003570171714" />
-      <entry key="M2" value="42.47656023611943" />
-      <entry key="M5" value="68.87859668880925" />
-      <entry key="M10" value="90.6638973456415" />
-      <entry key="M15" value="105.56548464019191" />
-      <entry key="M30" value="140.95803275977684" />
-      <entry key="H1" value="185.35930894150113" />
-      <entry key="H2" value="224.45200423518102" />
-      <entry key="H4" value="251.03256491160127" />
-      <entry key="D1" value="277.9941158641063" />
-      <entry key="W1" value="283.12849873172513" />
+      <entry key="MS100" value="0.8975009418722982" />
+      <entry key="MS500" value="1.3858989939647133" />
+      <entry key="S2" value="2.9257107444182413" />
+      <entry key="S5" value="4.797994750148743" />
+      <entry key="S10" value="7.431608385353722" />
+      <entry key="S30" value="12.527510125837903" />
+      <entry key="S60" value="14.947084654897381" />
+      <entry key="M2" value="17.409204865234965" />
+      <entry key="M5" value="33.56100005831168" />
+      <entry key="M10" value="65.65186046633481" />
+      <entry key="M15" value="90.54646028283095" />
+      <entry key="M30" value="142.1872353833966" />
+      <entry key="H1" value="200.56211835804774" />
+      <entry key="H2" value="251.12828567741505" />
+      <entry key="H4" value="285.70581429553863" />
+      <entry key="D1" value="321.07542799524657" />
+      <entry key="W1" value="327.8490128294108" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -110,44 +145,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Spring Boot.BeneficiaryServiceApplication.executor": "Run",
-    "Spring Boot.ChatBotServiceApplication.executor": "Run",
-    "Spring Boot.TransferServiceApplication.executor": "Run",
-    "git-widget-placeholder": "master",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/hajar/Documents/Arch_Microservices/Boulmane-Hajar-examen-sd-enset/gateway-service",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "/home/hajar/Documents/Arch_Microservices/Boulmane-Hajar-examen-sd-enset/src/main/java/net/hajar/Main.java"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.BeneficiaryServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.ChatBotServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.ConfigServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.DiscoveryServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.GatewayServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.TransferServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/hajar/Documents/Arch_Microservices/Boulmane-Hajar-examen-sd-enset/gateway-service&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;/home/hajar/Documents/Arch_Microservices/Boulmane-Hajar-examen-sd-enset/src/main/java/net/hajar/Main.java&quot;
   }
-}]]></component>
-  <component name="RunManager" selected="Spring Boot.ChatBotServiceApplication">
-    <configuration name="BeneficiaryServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
-      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
-      <module name="beneficiary-service" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="net.hajar.beneficiaryservice.BeneficiaryServiceApplication" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="net.hajar.beneficiaryservice.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
+}</component>
+  <component name="RunManager" selected="Spring Boot.GatewayServiceApplication">
     <configuration name="ChatBotServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
       <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
       <module name="chat-bot-service" />
@@ -155,6 +179,48 @@
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="net.hajar.chatbotservice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ConfigServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="config-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="net.hajar.configservice.ConfigServiceApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="net.hajar.configservice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DiscoveryServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="discovery-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="net.hajar.discoveryservice.DiscoveryServiceApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="net.hajar.discoveryservice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GatewayServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="gateway-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="net.hajar.gatewayservice.GatewayServiceApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="net.hajar.gatewayservice.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -178,7 +244,9 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Spring Boot.BeneficiaryServiceApplication" />
+        <item itemvalue="Spring Boot.GatewayServiceApplication" />
+        <item itemvalue="Spring Boot.ConfigServiceApplication" />
+        <item itemvalue="Spring Boot.DiscoveryServiceApplication" />
         <item itemvalue="Spring Boot.ChatBotServiceApplication" />
         <item itemvalue="Spring Boot.TransferServiceApplication" />
       </list>
@@ -221,6 +289,15 @@
           <url>file://$PROJECT_DIR$/src/main/java/net/hajar/Main.java</url>
           <line>13</line>
           <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/config-service/src/main/java/net/hajar/configservice/ConfigServiceApplication.java</url>
+          <line>9</line>
+          <properties class="net.hajar.configservice.ConfigServiceApplication" method="main">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="2" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

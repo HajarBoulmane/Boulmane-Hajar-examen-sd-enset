@@ -1,0 +1,41 @@
+<div class="card mb-4">
+  <div class="card-header">Nouveau virement</div>
+  <div class="card-body">
+    <form (ngSubmit)="save()" class="row g-2">
+      <div class="col-md-3">
+        <select class="form-select" name="beneficiaryId" [(ngModel)]="form.beneficiaryId">
+          <option value="" disabled>Bénéficiaire</option>
+          <option *ngFor="let b of beneficiaries" [value]="b.id">{{ b.name }} {{ b.firstName }}</option>
+        </select>
+      </div>
+      <div class="col-md-3"><input class="form-control" placeholder="RIB débité" name="sourceRib" [(ngModel)]="form.sourceRib"></div>
+      <div class="col-md-2"><input class="form-control" type="number" placeholder="Montant" name="amount" [(ngModel)]="form.amount"></div>
+      <div class="col-md-2"><input class="form-control" placeholder="Description" name="description" [(ngModel)]="form.description"></div>
+      <div class="col-md-1">
+        <select class="form-select" name="type" [(ngModel)]="form.type">
+          <option value="NORMAL">Normal</option>
+          <option value="INSTANT">Instantané</option>
+        </select>
+      </div>
+      <div class="col-md-1"><button class="btn btn-primary w-100" type="submit"><i class="bi bi-send"></i></button></div>
+    </form>
+    <div *ngIf="message" class="alert alert-success mt-3 mb-0">{{ message }}</div>
+    <div *ngIf="error" class="alert alert-danger mt-3 mb-0">{{ error }}</div>
+  </div>
+</div>
+
+<table class="table table-striped align-middle">
+  <thead><tr><th>ID</th><th>Bénéficiaire</th><th>RIB</th><th>Montant</th><th>Type</th><th>Statut</th><th>Actions</th></tr></thead>
+  <tbody>
+    <tr *ngFor="let t of transfers">
+      <td>{{ t.id }}</td><td>{{ t.beneficiaryId }}</td><td>{{ t.sourceRib }}</td>
+      <td>{{ t.amount }} DH</td><td>{{ t.type }}</td>
+      <td><span class="badge text-bg-secondary">{{ t.status }}</span></td>
+      <td>
+        <button class="btn btn-sm btn-success me-1" (click)="changeStatus(t.id, 'EXECUTED')">Exécuter</button>
+        <button class="btn btn-sm btn-warning me-1" (click)="changeStatus(t.id, 'REJECTED')">Rejeter</button>
+        <button class="btn btn-sm btn-outline-danger" (click)="changeStatus(t.id, 'CANCELED')">Annuler</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

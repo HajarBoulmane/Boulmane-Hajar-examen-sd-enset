@@ -37,3 +37,5 @@ build/
 
 ### Mac OS ###
 .DS_Store.env
+bank-front/node_modules/
+bank-front/.angular/
